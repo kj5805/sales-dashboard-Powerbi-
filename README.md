@@ -1,4 +1,5 @@
-# Sales Insights Dashboard - Power BI
+AtliQ Hardware Sales Analy
+
 
 ## Project Overview
 This project analyzes sales performance across customers, markets, products, and time using Power BI.
